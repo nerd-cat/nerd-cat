@@ -14,25 +14,33 @@
   </rect>
 </clipPath>
 <g clip-path="url(#barclip)">
-<rect x="25.0" y="50" width="308.7" height="8" fill="#000080"/>
-<rect x="332.7" y="50" width="24.5" height="8" fill="#3572A5"/>
-<rect x="356.2" y="50" width="20.2" height="8" fill="#663399"/>
-<rect x="375.4" y="50" width="11.9" height="8" fill="#89e051"/>
-<rect x="386.3" y="50" width="9.7" height="8" fill="#dea584"/>
+<rect x="25.0" y="50" width="205.5" height="8" fill="#3178c6"/>
+<rect x="229.5" y="50" width="84.7" height="8" fill="#000080"/>
+<rect x="313.2" y="50" width="70.5" height="8" fill="#3572A5"/>
+<rect x="382.6" y="50" width="7.6" height="8" fill="#663399"/>
+<rect x="389.2" y="50" width="4.0" height="8" fill="#89e051"/>
+<rect x="392.1" y="50" width="3.4" height="8" fill="#dea584"/>
+<rect x="394.5" y="50" width="1.5" height="8" fill="#f1e05a"/>
 </g>
 <g class="stagger" style="animation-delay: 450ms">
-  <circle cx="30" cy="76.0" r="5" fill="#000080"/>  <text x="42" y="80.0" class="lang-name">Lua <tspan class="lang-pct">83.16%</tspan></text>
+  <circle cx="30" cy="76.0" r="5" fill="#3178c6"/>  <text x="42" y="80.0" class="lang-name">TypeScript <tspan class="lang-pct">55.28%</tspan></text>
 </g>
 <g class="stagger" style="animation-delay: 600ms">
-  <circle cx="30" cy="105.5" r="5" fill="#3572A5"/>  <text x="42" y="109.5" class="lang-name">Python <tspan class="lang-pct">6.36%</tspan></text>
+  <circle cx="30" cy="95.66666666666667" r="5" fill="#000080"/>  <text x="42" y="99.66666666666667" class="lang-name">Lua <tspan class="lang-pct">22.61%</tspan></text>
 </g>
 <g class="stagger" style="animation-delay: 750ms">
-  <circle cx="30" cy="135.0" r="5" fill="#663399"/>  <text x="42" y="139.0" class="lang-name">CSS <tspan class="lang-pct">5.18%</tspan></text>
+  <circle cx="30" cy="115.33333333333334" r="5" fill="#3572A5"/>  <text x="42" y="119.33333333333334" class="lang-name">Python <tspan class="lang-pct">18.78%</tspan></text>
 </g>
 <g class="stagger" style="animation-delay: 900ms">
-  <circle cx="30" cy="164.5" r="5" fill="#89e051"/>  <text x="42" y="168.5" class="lang-name">Shell <tspan class="lang-pct">2.93%</tspan></text>
+  <circle cx="30" cy="135.0" r="5" fill="#663399"/>  <text x="42" y="139.0" class="lang-name">CSS <tspan class="lang-pct">1.77%</tspan></text>
 </g>
 <g class="stagger" style="animation-delay: 1050ms">
-  <circle cx="30" cy="194.0" r="5" fill="#dea584"/>  <text x="42" y="198.0" class="lang-name">Rust <tspan class="lang-pct">2.36%</tspan></text>
+  <circle cx="30" cy="154.66666666666669" r="5" fill="#89e051"/>  <text x="42" y="158.66666666666669" class="lang-name">Shell <tspan class="lang-pct">0.80%</tspan></text>
+</g>
+<g class="stagger" style="animation-delay: 1200ms">
+  <circle cx="30" cy="174.33333333333334" r="5" fill="#dea584"/>  <text x="42" y="178.33333333333334" class="lang-name">Rust <tspan class="lang-pct">0.64%</tspan></text>
+</g>
+<g class="stagger" style="animation-delay: 1350ms">
+  <circle cx="30" cy="194.0" r="5" fill="#f1e05a"/>  <text x="42" y="198.0" class="lang-name">JavaScript <tspan class="lang-pct">0.13%</tspan></text>
 </g>
 </svg>

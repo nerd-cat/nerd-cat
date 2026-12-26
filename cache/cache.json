@@ -1,39 +1,49 @@
 {
   "stats": {
     "stars": 60,
-    "repos": 9,
-    "commits": 1761,
-    "total_commits": 1349,
-    "prs": 7,
+    "repos": 10,
+    "commits": 1841,
+    "total_commits": 1427,
+    "prs": 8,
     "issues": 1,
     "reviews": 1,
     "followers": 6
   },
   "langs": [
     {
+      "name": "TypeScript",
+      "pct": 55.27506680729899,
+      "color": "#3178c6"
+    },
+    {
       "name": "Lua",
-      "pct": 83.15993253085946,
+      "pct": 22.60932008721427,
       "color": "#000080"
     },
     {
       "name": "Python",
-      "pct": 6.363183316721613,
+      "pct": 18.776290391838877,
       "color": "#3572A5"
     },
     {
       "name": "CSS",
-      "pct": 5.184773441692863,
+      "pct": 1.7706539819651559,
       "color": "#663399"
     },
     {
       "name": "Shell",
-      "pct": 2.9345242658897495,
+      "pct": 0.7978313162601253,
       "color": "#89e051"
     },
     {
       "name": "Rust",
-      "pct": 2.3575864448363104,
+      "pct": 0.64097486544739,
       "color": "#dea584"
+    },
+    {
+      "name": "JavaScript",
+      "pct": 0.1298625499751948,
+      "color": "#f1e05a"
     }
   ]
 }
