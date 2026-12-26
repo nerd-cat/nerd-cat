@@ -23,7 +23,7 @@
 <rect x="394.5" y="50" width="1.5" height="8" fill="#f1e05a"/>
 </g>
 <g class="stagger" style="animation-delay: 450ms">
-  <circle cx="30" cy="76.0" r="5" fill="#3178c6"/>  <text x="42" y="80.0" class="lang-name">TypeScript <tspan class="lang-pct">55.28%</tspan></text>
+  <circle cx="30" cy="76.0" r="5" fill="#3178c6"/>  <text x="42" y="80.0" class="lang-name">TypeScript <tspan class="lang-pct">55.27%</tspan></text>
 </g>
 <g class="stagger" style="animation-delay: 600ms">
   <circle cx="30" cy="95.66666666666667" r="5" fill="#000080"/>  <text x="42" y="99.66666666666667" class="lang-name">Lua <tspan class="lang-pct">22.61%</tspan></text>
