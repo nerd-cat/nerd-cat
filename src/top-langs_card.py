@@ -11,8 +11,7 @@ TITLE_COLOR = "#e6edf3"
 
 def render_langs_card(langs):
     width = 420
-    row_h = 22
-    height = 45 + 18 + row_h * len(langs) + 15
+    height = 218
     bar_w = width - 50
 
     svg = [
@@ -47,6 +46,7 @@ def render_langs_card(langs):
     svg.append("</g>")
 
     y0 = bar_y + 30
+    row_h = (height - y0 - 20) / max(len(langs) - 1, 1)
     for i, lang in enumerate(langs):
         cy = y0 + i * row_h
         delay = (i + 3) * 150

@@ -20,50 +20,6 @@ ICONS = {
 }
 
 
-def exponential_cdf(x):
-    return 1 - 2 ** -x
-
-
-def log_normal_cdf(x):
-    return x / (1 + x)
-
-
-def grade(stats, all_commits=False):
-    COMMITS_MEDIAN, COMMITS_WEIGHT = (1000 if all_commits else 250), 2
-    PRS_MEDIAN, PRS_WEIGHT = 50, 3
-    ISSUES_MEDIAN, ISSUES_WEIGHT = 25, 1
-    REVIEWS_MEDIAN, REVIEWS_WEIGHT = 2, 1
-    STARS_MEDIAN, STARS_WEIGHT = 50, 4
-    FOLLOWERS_MEDIAN, FOLLOWERS_WEIGHT = 10, 1
-
-    TOTAL_WEIGHT = (
-        COMMITS_WEIGHT
-        + PRS_WEIGHT
-        + ISSUES_WEIGHT
-        + REVIEWS_WEIGHT
-        + STARS_WEIGHT
-        + FOLLOWERS_WEIGHT
-    )
-
-    THRESHOLDS = [1, 12.5, 25, 37.5, 50, 62.5, 75, 87.5, 100]
-    LEVELS = ["S", "A+", "A", "A-", "B+", "B", "B-", "C+", "C"]
-
-    rank = 1 - (
-        COMMITS_WEIGHT * exponential_cdf(stats["total_commits"] / COMMITS_MEDIAN)
-        + PRS_WEIGHT * exponential_cdf(stats["prs"] / PRS_MEDIAN)
-        + ISSUES_WEIGHT * exponential_cdf(stats["issues"] / ISSUES_MEDIAN)
-        + REVIEWS_WEIGHT * exponential_cdf(stats["reviews"] / REVIEWS_MEDIAN)
-        + STARS_WEIGHT * log_normal_cdf(stats["stars"] / STARS_MEDIAN)
-        + FOLLOWERS_WEIGHT * log_normal_cdf(stats["followers"] / FOLLOWERS_MEDIAN)
-    ) / TOTAL_WEIGHT
-
-    percentile = rank * 100
-    level = next(
-        LEVELS[i] for i, t in enumerate(THRESHOLDS) if percentile <= t
-    )
-    return level, percentile
-
-
 def render_stats_card(stats):
     rows = [
         ("star", "Total Stars", stats["stars"]),
@@ -74,17 +30,9 @@ def render_stats_card(stats):
         ("people", "Followers", stats["followers"]),
     ]
     row_h = 25
-    width = 495
+    width = 420
     first_row_y = 70
-    rows_center_y = first_row_y - 2 + (row_h * (len(rows) - 1)) / 2
     height = first_row_y - 14 + row_h * len(rows) + 12
-    grade_letter, percentile = grade(stats)
-    ring_fill_pct = 100 - percentile
-    ring_r = 55
-    ring_cx, ring_cy = width - 90, rows_center_y - 5
-    circumference = 2 * 3.14159265 * ring_r
-    dash = circumference * (ring_fill_pct / 100)
-    end_offset = circumference - dash
 
     svg = [
         f'<svg xmlns="http://www.w3.org/2000/svg" width="{width}" height="{height}" viewBox="0 0 {width} {height}">',
@@ -92,11 +40,7 @@ def render_stats_card(stats):
         f'  .header {{ font: 600 18px "Segoe UI", Ubuntu, sans-serif; fill: {TITLE_COLOR}; animation: fadeIn 0.8s ease-in-out forwards; }}',
         f'  .stat {{ font: 600 15px "Segoe UI", Ubuntu, sans-serif; fill: {TEXT_COLOR}; }}',
         f"  .stagger {{ opacity: 0; animation: fadeIn 0.3s ease-in-out forwards; }}",
-        f"  .rank-ring {{ fill: none; stroke: #30363d; stroke-width: 6; }}",
-        f"  .rank-circle {{ fill: none; stroke: {TITLE_COLOR}; stroke-width: 6; stroke-linecap: round; animation: drawIn 1s ease-in-out forwards; }}",
-        f'  .rank-text {{ font: 700 24px "Segoe UI", Ubuntu, sans-serif; fill: {TITLE_COLOR}; text-anchor: middle; animation: fadeIn 0.8s ease-in-out forwards; }}',
         f"  @keyframes fadeIn {{ from {{ opacity: 0; }} to {{ opacity: 1; }} }}",
-        f"  @keyframes drawIn {{ from {{ stroke-dashoffset: {circumference:.1f}; }} to {{ stroke-dashoffset: {end_offset:.1f}; }} }}",
         "</style>",
         f'<rect x="0.5" y="0.5" width="{width-1}" height="{height-1}" rx="4.5" fill="{BG_COLOR}" stroke="#30363d" stroke-width="1"/>',
         f'<g transform="translate(25, 20)">',
@@ -116,22 +60,10 @@ def render_stats_card(stats):
         )
         svg.append(
             f'  <text x="24" y="12" class="stat">{label}:</text>'
-            f'  <text x="280" y="12" class="stat" font-weight="600" text-anchor="end">{value:,}</text>'
+            f'  <text x="370" y="12" class="stat" font-weight="600" text-anchor="end">{value:,}</text>'
         )
         svg.append("</g>")
         y += row_h
-
-    svg.append(
-        f'<circle cx="{ring_cx}" cy="{ring_cy}" r="{ring_r}" class="rank-ring"/>'
-    )
-    svg.append(
-        f'<circle cx="{ring_cx}" cy="{ring_cy}" r="{ring_r}" '
-        f'stroke-dasharray="{circumference:.1f}" '
-        f'transform="rotate(-90 {ring_cx} {ring_cy})" class="rank-circle"/>'
-    )
-    svg.append(
-        f'<text x="{ring_cx}" y="{ring_cy+7}" class="rank-text">{grade_letter}</text>'
-    )
 
     svg.append("</svg>")
     return "\n".join(svg)
