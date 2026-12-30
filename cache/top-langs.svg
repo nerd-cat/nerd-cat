@@ -14,9 +14,9 @@
   </rect>
 </clipPath>
 <g clip-path="url(#barclip)">
-<rect x="25.0" y="50" width="213.7" height="8" fill="#3178c6"/>
-<rect x="237.7" y="50" width="91.0" height="8" fill="#000080"/>
-<rect x="327.7" y="50" width="54.8" height="8" fill="#3572A5"/>
+<rect x="25.0" y="50" width="213.3" height="8" fill="#3178c6"/>
+<rect x="237.3" y="50" width="91.1" height="8" fill="#000080"/>
+<rect x="327.4" y="50" width="55.0" height="8" fill="#3572A5"/>
 <rect x="381.4" y="50" width="8.0" height="8" fill="#663399"/>
 <rect x="388.4" y="50" width="4.2" height="8" fill="#89e051"/>
 <rect x="391.6" y="50" width="3.6" height="8" fill="#dea584"/>
@@ -24,16 +24,16 @@
 <rect x="394.6" y="50" width="1.4" height="8" fill="#384d54"/>
 </g>
 <g class="stagger" style="animation-delay: 450ms">
-  <circle cx="30" cy="76.0" r="5" fill="#3178c6"/>  <text x="42" y="80.0" class="lang-name">TypeScript <tspan class="lang-pct">57.49%</tspan></text>
+  <circle cx="30" cy="76.0" r="5" fill="#3178c6"/>  <text x="42" y="80.0" class="lang-name">TypeScript <tspan class="lang-pct">57.38%</tspan></text>
 </g>
 <g class="stagger" style="animation-delay: 600ms">
-  <circle cx="30" cy="92.85714285714286" r="5" fill="#000080"/>  <text x="42" y="96.85714285714286" class="lang-name">Lua <tspan class="lang-pct">24.31%</tspan></text>
+  <circle cx="30" cy="92.85714285714286" r="5" fill="#000080"/>  <text x="42" y="96.85714285714286" class="lang-name">Lua <tspan class="lang-pct">24.36%</tspan></text>
 </g>
 <g class="stagger" style="animation-delay: 750ms">
-  <circle cx="30" cy="109.71428571428572" r="5" fill="#3572A5"/>  <text x="42" y="113.71428571428572" class="lang-name">Python <tspan class="lang-pct">14.53%</tspan></text>
+  <circle cx="30" cy="109.71428571428572" r="5" fill="#3572A5"/>  <text x="42" y="113.71428571428572" class="lang-name">Python <tspan class="lang-pct">14.59%</tspan></text>
 </g>
 <g class="stagger" style="animation-delay: 900ms">
-  <circle cx="30" cy="126.57142857142856" r="5" fill="#663399"/>  <text x="42" y="130.57142857142856" class="lang-name">CSS <tspan class="lang-pct">1.88%</tspan></text>
+  <circle cx="30" cy="126.57142857142856" r="5" fill="#663399"/>  <text x="42" y="130.57142857142856" class="lang-name">CSS <tspan class="lang-pct">1.89%</tspan></text>
 </g>
 <g class="stagger" style="animation-delay: 1050ms">
   <circle cx="30" cy="143.42857142857144" r="5" fill="#89e051"/>  <text x="42" y="147.42857142857144" class="lang-name">Shell <tspan class="lang-pct">0.86%</tspan></text>
