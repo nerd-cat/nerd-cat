@@ -5,7 +5,7 @@ Just a random 16-year-old Linux enthusiast who enjoys tinkering with software
 ### Socials
 
 [![Discord](assets/discord.svg)](https://discord.com/users/1348948197791498302)
-[![Reddit](assets/reddit.svg)](https://reddit.com/user/nerdy_cat_guy)
+<!-- [![Reddit](assets/reddit.svg)](https://reddit.com/user/nerdy_cat_guy) -->
 
 ### Tech Stack
 
